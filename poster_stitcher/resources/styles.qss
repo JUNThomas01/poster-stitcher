@@ -1,0 +1,138 @@
+/* Main window */
+QMainWindow {
+    background-color: #f5f5f5;
+    color: #000;
+}
+
+/* Global defaults */
+QWidget {
+    color: #000;
+    font-size: 13px;
+}
+
+QGroupBox {
+    font-size: 12px;
+    font-weight: normal;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 12px;
+    padding-top: 18px;
+    padding-bottom: 4px;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 8px;
+    padding: 0 6px;
+    background-color: #f5f5f5;
+    color: #000;
+}
+
+/* Labels */
+QLabel {
+    color: #000;
+    font-size: 13px;
+}
+
+/* List widget */
+QListWidget {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    color: #000;
+    font-size: 12px;
+}
+QListWidget::item {
+    border-bottom: 1px solid #f0f0f0;
+}
+QListWidget::item:hover {
+    background-color: #e3f2fd;
+}
+QListWidget::item:selected {
+    background-color: #bbdefb;
+    color: #000;
+}
+
+/* Scroll area */
+QScrollArea {
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* SpinBox */
+QSpinBox, QDoubleSpinBox {
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 3px 6px;
+    font-size: 13px;
+    color: #000;
+    background-color: #fff;
+}
+
+/* ComboBox */
+QComboBox {
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 4px 8px;
+    font-size: 13px;
+    background-color: #fff;
+    color: #000;
+}
+QComboBox:hover {
+    border-color: #4A90D9;
+}
+QComboBox QAbstractItemView {
+    color: #000;
+    background-color: #fff;
+    selection-background-color: #4A90D9;
+    selection-color: #fff;
+}
+
+/* Slider */
+QSlider::groove:horizontal {
+    border: none;
+    height: 4px;
+    background-color: #e0e0e0;
+    border-radius: 2px;
+}
+QSlider::handle:horizontal {
+    background-color: #4A90D9;
+    border: none;
+    width: 14px;
+    height: 14px;
+    margin: -5px 0;
+    border-radius: 7px;
+}
+QSlider::handle:horizontal:hover {
+    background-color: #357ABD;
+}
+QSlider::sub-page:horizontal {
+    background-color: #4A90D9;
+    border-radius: 2px;
+}
+
+/* Menu */
+QMenuBar {
+    color: #000;
+    font-size: 13px;
+}
+QMenuBar::item:selected {
+    background-color: #e3f2fd;
+}
+QMenu {
+    color: #000;
+    font-size: 13px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+QMenu::item:selected {
+    background-color: #4A90D9;
+    color: #fff;
+}
+
+/* Status bar area */
+QStatusBar {
+    color: #666;
+    font-size: 12px;
+}
